@@ -1,0 +1,79 @@
+
+{% load static %}
+
+<!-- Categories Feature Banner -->
+<section class="px-4 md:px-10 py-12">
+
+    <div class="max-w-7xl mx-auto">
+
+        <!-- Feature Image -->
+        <a href="#book-categories"
+           class="block relative overflow-hidden rounded-3xl shadow-xl group">
+
+            <img
+                src="{% static 'images/1.png' %}"
+                alt="Bookly Features - Girl Reading a Book"
+                class="w-full h-auto object-cover transition duration-500 group-hover:scale-[1.01]"
+            >
+
+        </a>
+
+        <!-- Categories -->
+        <div id="book-categories" class="mt-16">
+
+            <div class="flex flex-col md:flex-row justify-between md:items-end gap-3 mb-8">
+
+                <div>
+                    <span class="text-purple-600 font-semibold text-sm tracking-widest uppercase">
+                        Explore Books
+                    </span>
+
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-2">
+                        Browse Categories
+                    </h2>
+
+                    <p class="text-gray-500 mt-2">
+                        Discover your next favorite book from our collections.
+                    </p>
+                </div>
+
+                <a href="#"
+                   class="text-purple-600 font-semibold hover:text-purple-800 transition">
+                    View All Categories →
+                </a>
+
+            </div>
+
+            <!-- Category Cards -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+
+                <a href="#" class="bg-purple-50 rounded-2xl p-6 hover:shadow-lg hover:-translate-y-1 transition">
+                    <div class="text-4xl mb-4">📚</div>
+                    <h3 class="text-lg font-bold text-gray-800">Fiction</h3>
+                    <p class="text-sm text-gray-500 mt-1">Amazing stories</p>
+                </a>
+
+                <a href="#" class="bg-blue-50 rounded-2xl p-6 hover:shadow-lg hover:-translate-y-1 transition">
+                    <div class="text-4xl mb-4">🧠</div>
+                    <h3 class="text-lg font-bold text-gray-800">Education</h3>
+                    <p class="text-sm text-gray-500 mt-1">Learn and grow</p>
+                </a>
+
+                <a href="#" class="bg-pink-50 rounded-2xl p-6 hover:shadow-lg hover:-translate-y-1 transition">
+                    <div class="text-4xl mb-4">❤️</div>
+                    <h3 class="text-lg font-bold text-gray-800">Romance</h3>
+                    <p class="text-sm text-gray-500 mt-1">Love stories</p>
+                </a>
+
+                <a href="#" class="bg-yellow-50 rounded-2xl p-6 hover:shadow-lg hover:-translate-y-1 transition">
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="text-lg font-bold text-gray-800">Science</h3>
+                    <p class="text-sm text-gray-500 mt-1">Explore knowledge</p>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>

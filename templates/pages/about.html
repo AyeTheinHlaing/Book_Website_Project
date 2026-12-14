@@ -1,0 +1,12 @@
+{% extends 'main.html' %}
+{% block content %}
+{% include 'partials\about\hero.html' %}
+<a href="{% url 'create_book_Borrower' %}">
+<button class="block mx-auto px-8 py-2.5 bg-indigo-600 rounded-lg text-white cursor-pointer">
+    Add Borrower
+</button>
+</a>
+{% include 'partials\about\feature.html' %}
+
+
+{% endblock %}

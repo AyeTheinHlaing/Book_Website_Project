@@ -1,0 +1,10 @@
+{% extends 'main.html' %}
+{% block content %}
+<form method="POST">
+    {% csrf_token %}
+    {{form.as_p}}
+    <h1>delete Borrower form</h1>
+    
+    
+</form>
+{% endblock %}

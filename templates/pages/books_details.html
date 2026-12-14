@@ -1,0 +1,50 @@
+
+{% extends 'main.html' %}
+
+{% block content %}
+
+<div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition duration-300 hover:-translate-y-2 max-w-md mx-auto my-10">
+    <div class="relative bg-indigo-50 p-5">
+
+        
+
+        {% if books_details.image %}
+        <img src="{{ books_details.image.url }}"
+            class="h-56 w-full object-contain group-hover:scale-105 transition duration-500"
+            alt="{{ books_details.title }}">
+        {% endif %}
+
+    </div>
+
+    <div class="p-5 mx-auto">
+
+        <p class="text-xs text-indigo-500 font-medium">Fiction</p>
+
+        <h3 class="font-bold text-gray-900 mt-2 ">
+            {{ books_details.title }}
+        </h3>
+
+        <p class="text-sm text-gray-500 mt-1 ">
+            {{ books_details.content }}
+        </p>
+
+        <p class="text-xs text-gray-400 mt-2">
+            Date: {{ books_details.created_at|date:'d-m-Y' }}
+        </p>
+
+        <div class="flex items-center justify-between mt-4">
+
+            <span class="text-indigo-600 font-bold">$15.00</span>
+
+            <a href="{% url 'books' %}"
+                class="bg-indigo-100 text-indigo-600 px-4 py-2 rounded-full text-sm hover:bg-indigo-600 hover:text-white transition">
+                Explore
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
